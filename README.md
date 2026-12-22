@@ -27,3 +27,11 @@ npx -y verisbom-mcp
   }
 }
 ```
+
+## Live Research & Free Browser Tools
+
+- **2026 Primary Research:** [OSS CRA Readiness Benchmark](https://verisbom.com/benchmarks/oss-cra-readiness) — Across 75 top OSS repositories, 82.7% declare SPDX licenses and 61.3% ship `SECURITY.md`, yet only **9.3%** publish SBOM release assets.
+- **Free Browser Utilities:**
+  - [EU CRA Product Classifier](https://verisbom.com/tools/cra-classifier) — Map your product to Default, Important Class I/II, or Critical CRA conformity tiers.
+  - [OpenVEX v0.2.0 Generator](https://verisbom.com/tools/openvex-generator) — Create compliant vulnerability exploitability statements in seconds.
+- **Live Keyless Scanner:** [verisbom.com](https://verisbom.com) — Instant CRA SBOM, OSV/KEV, and license readiness audit for any public GitHub repo.
