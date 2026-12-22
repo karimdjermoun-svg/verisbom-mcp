@@ -1,13 +1,13 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.karimdjermoun-svg/verisbom-mcp",
-  "description": "Automated EU Cyber Resilience Act (CRA) & enterprise SBOM technical clearance, CISA KEV detection, OpenVEX generation, and Annex VII checklist server (not a Notified Body or legal counsel).",
-  "version": "0.1.0",
+  "description": "EU CRA SBOM, CISA KEV, OpenVEX & Annex VII technical clearance server (not a Notified Body).",
+  "version": "0.1.1",
   "packages": [
     {
-      "registry_type": "npm",
+      "registryType": "npm",
       "identifier": "verisbom-mcp",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": {
         "type": "stdio"
       }

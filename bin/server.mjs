@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * verisbom-mcp v0.1.0 — Zero-dependency stdio JSON-RPC 2.0 MCP Server
+ * verisbom-mcp v0.1.1 — Zero-dependency stdio JSON-RPC 2.0 MCP Server
  * Tools:
  *   1. check_repo_cra_readiness      -> GET https://verisbom.com/api/check?repo=<owner/repo>&ref=mcp
  *   2. generate_openvex_statement    -> Offline deterministic OpenVEX v0.2.0 JSON generator
@@ -12,7 +12,7 @@
 
 import readline from "node:readline";
 
-const SERVER_INFO = { name: "verisbom-mcp", version: "0.1.0" };
+const SERVER_INFO = { name: "verisbom-mcp", version: "0.1.1" };
 const PROTOCOL_VERSION = "2024-11-05";
 const API_BASE = "https://verisbom.com/api/check";
 const DISCLAIMER =
