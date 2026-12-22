@@ -1,0 +1,37 @@
+{
+  "name": "verisbom-mcp",
+  "version": "0.1.0",
+  "description": "Zero-dependency stdio MCP server for EU Cyber Resilience Act (CRA) SBOM clearance, CISA KEV checks, OpenVEX statement generation, and Annex VII checklists via VeriSBOM.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "verisbom-mcp": "./bin/server.mjs"
+  },
+  "files": [
+    "bin/server.mjs",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "sbom",
+    "eu-cra",
+    "cisa-kev",
+    "openvex",
+    "cyclonedx",
+    "verisbom"
+  ],
+  "homepage": "https://verisbom.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/karimdjermoun-svg/verisbom-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/karimdjermoun-svg/verisbom-mcp/issues"
+  }
+}
