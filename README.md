@@ -28,6 +28,32 @@ npx -y verisbom-mcp
 }
 ```
 
+## Run in CI + Live Badge
+
+Use the matching [verisbom-cli GitHub Action](https://github.com/karimdjermoun-svg/verisbom-cli) to gate CI, and this MCP server (`npx -y verisbom-mcp`) to run the same checks from Cursor, Claude Code, or Windsurf:
+
+```yaml
+name: VeriSBOM EU CRA & SBOM Gate
+on: [push, pull_request]
+jobs:
+  verisbom:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: karimdjermoun-svg/verisbom-cli@v0.1.0
+        with:
+          repo: ${{ github.repository }}
+          min-score: "80"
+          fail-on-kev: "true"
+```
+
+Show a live badge in your README (the image shows the latest stored result for that target, or 'Check Score' if none is stored yet):
+
+```markdown
+[![VeriSBOM CRA SBOM rating](https://verisbom.com/badge/verisbom.svg?size=micro)](https://verisbom.com/r/verisbom)
+```
+
+Create your own badge at [verisbom.com/badges](https://verisbom.com/badges). VeriSBOM is an automated technical check, not an EU Notified Body and not legal counsel (see notice above).
+
 ## Live Research & Free Browser Tools
 
 - **2026 Primary Research:** [OSS CRA Readiness Benchmark](https://verisbom.com/benchmarks/oss-cra-readiness) — Across 75 top OSS repositories, 82.7% declare SPDX licenses and 61.3% ship `SECURITY.md`, yet only **9.3%** publish SBOM release assets.
