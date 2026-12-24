@@ -114,8 +114,13 @@ async function handleToolCall(name, args = {}) {
     if (!cveId || !productPurl || !status) {
       throw new Error("Missing required fields: cveId, productPurl, status.");
     }
-    if (status === "not_affected" && justification && !VALID_VEX_JUSTIFICATIONS.includes(justification)) {
-      throw new Error(`Invalid justification. Must be one of: ${VALID_VEX_JUSTIFICATIONS.join(", ")}`);
+    if (status === "not_affected") {
+      if (!justification) {
+        throw new Error(`justification is required when status is "not_affected". Must be one of: ${VALID_VEX_JUSTIFICATIONS.join(", ")}`);
+      }
+      if (!VALID_VEX_JUSTIFICATIONS.includes(justification)) {
+        throw new Error(`Invalid justification. Must be one of: ${VALID_VEX_JUSTIFICATIONS.join(", ")}`);
+      }
     }
     const now = new Date().toISOString();
     const stmt = {
@@ -124,9 +129,8 @@ async function handleToolCall(name, args = {}) {
       status: String(status),
       ...(status === "not_affected"
         ? {
-            justification: justification || "vulnerable_code_not_in_execute_path",
-            impact_statement:
-              impactStatement || "Verified excluded from production execution path via engineering review."
+            justification,
+            ...(impactStatement ? { impact_statement: String(impactStatement) } : {})
           }
         : {}),
       ...(status !== "not_affected" && impactStatement ? { action_statement: String(impactStatement) } : {})
