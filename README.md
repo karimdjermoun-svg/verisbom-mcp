@@ -1,5 +1,12 @@
 # verisbom-mcp
 
+<!-- live-badge-marketplace-mesh -->
+[![VeriSBOM Live Trust Badge](https://verisbom.com/badge/verisbom.com.svg)](https://verisbom.com/badges) [![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-VeriSBOM%20EU%20CRA%20Action-2088FF?logo=githubactions&logoColor=white)](https://github.com/marketplace/actions/verisbom-eu-cra-sbom-clearance-check)
+
+> **Embed your own live badge:** [Generate a free SVG trust badge at verisbom.com/badges](https://verisbom.com/badges) · **CI/CD Gate:** [Install from GitHub Marketplace](https://github.com/marketplace/actions/verisbom-eu-cra-sbom-clearance-check)
+<!-- /live-badge-marketplace-mesh -->
+
+
 Zero-dependency stdio Model Context Protocol (MCP) server for **EU Cyber Resilience Act (CRA)** & enterprise SBOM clearance via [VeriSBOM](https://verisbom.com).
 
 > **Non-Notified-Body & Non-Legal-Counsel Notice:** VeriSBOM provides automated technical evidence only. It is **NOT** an EU Notified Body, **NOT** legal counsel, and does **NOT** issue CE marking.
