@@ -1,0 +1,29 @@
+{
+  "name": "verisbom",
+  "displayName": "VeriSBOM EU CRA & SBOM Checks",
+  "version": "0.1.2",
+  "description": "EU Cyber Resilience Act (CRA) SBOM readiness checks for Grok Bot, Grok Build and Cursor: score a public GitHub repository for SBOM, OSV.dev and CISA KEV exposure and SPDX license readiness, generate OpenVEX v0.2.0 statements, and get the CRA Article 14 and Annex VII technical evidence checklist. Runs the MIT verisbom-mcp server locally, no account or API key required.",
+  "author": {
+    "name": "VeriSBOM (SlateRule)",
+    "email": "karim@247midlar.is"
+  },
+  "homepage": "https://verisbom.com",
+  "repository": "https://github.com/karimdjermoun-svg/verisbom-mcp",
+  "license": "MIT",
+  "keywords": [
+    "sbom",
+    "cra",
+    "eu-cra",
+    "cyber-resilience-act",
+    "cisa-kev",
+    "openvex",
+    "cyclonedx",
+    "supply-chain",
+    "compliance",
+    "mcp"
+  ],
+  "category": "integrations",
+  "logo": "assets/logo.svg",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

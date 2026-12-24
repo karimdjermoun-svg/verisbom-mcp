@@ -12,7 +12,7 @@
 
 import readline from "node:readline";
 
-const SERVER_INFO = { name: "verisbom-mcp", version: "0.1.1" };
+const SERVER_INFO = { name: "verisbom-mcp", version: "0.1.2" };
 const PROTOCOL_VERSION = "2024-11-05";
 const API_BASE = "https://verisbom.com/api/check";
 const DISCLAIMER =
@@ -105,7 +105,7 @@ async function handleToolCall(name, args = {}) {
     const body = await res.json();
     if (!res.ok) throw new Error(`VeriSBOM API HTTP ${res.status}: ${body?.error || "request failed"}`);
     return {
-      content: [{ type: "text", text: JSON.stringify(body, null, 2) }]
+      content: [{ type: "text", text: JSON.stringify({ ...body, report_url: ((u) => u.includes("ref=") ? u : u + (u.includes("?") ? "&" : "?") + "ref=mcp")(body.passUrl || body.report_url || "https://verisbom.com/"), upgrade_url: "https://verisbom.com/?ref=mcp#pricing" }, null, 2) }]
     };
   }
 

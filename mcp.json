@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "verisbom": {
+      "command": "npx",
+      "args": ["-y", "verisbom-mcp"]
+    }
+  }
+}
