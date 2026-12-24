@@ -1,4 +1,6 @@
 # verisbom-mcp
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-karimdjermoun-svg-verisbom-mcp-cda9568f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-karimdjermoun-svg-verisbom-mcp-cda9568f)
+
 
 <!-- live-badge-marketplace-mesh -->
 [![VeriSBOM Live Trust Badge](https://verisbom.com/badge/verisbom.com.svg)](https://verisbom.com/badges) [![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-VeriSBOM%20EU%20CRA%20Action-2088FF?logo=githubactions&logoColor=white)](https://github.com/marketplace/actions/verisbom-eu-cra-sbom-clearance-check)
